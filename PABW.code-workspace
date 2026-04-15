@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/web_dev_pertemuan3/web_dev_pertemuan3/03_crud_app"
+		},
+		{
+			"path": "../../../Downloads/web_dev_pertemuan3/web_dev_pertemuan3/04_monolith_demo"
+		},
+		{
+			"path": "../../../Downloads/web_dev_pertemuan3/web_dev_pertemuan3/01_web_server_socket"
+		},
+		{
+			"path": "../../../Downloads/web_dev_pertemuan3/web_dev_pertemuan3/02_flask_dasar"
+		}
+	],
+	"settings": {}
+}
